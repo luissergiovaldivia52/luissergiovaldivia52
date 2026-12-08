@@ -1,175 +1,145 @@
-#  Luis Sergio Valdivia
+<div align="center">
 
-## Table of contents
+# Luis Sergio Valdivia
 
+### Automatización industrial · Desarrollador Full Stack
 
+Puesta en marcha de equipos de producción con **Siemens TIA Portal**, con unos veinte años de experiencia en la industria automotriz.
 
-* [Developer](#Developer)
-    * [Puedes encontrarme en](#technologies)
-    * [Descripcion personal](#setup)
-* [Tecnologias](#tecnologias)
-  *  [Tecnologias Web](#web)
-  *  [Tecnologias Automatismo](#automatismo)
-   * [Tecnologias Industria 4.0](#industria40)
-  
-* [Proyectos](#proyecto)
-  *  [Proyecto Web](#proyecto-web)
-  *  [Proyecto Automatismo](#proyecto-automatismo)
-  *  [Proyecto Industria 4.0](#proyecto-industria40)
-#
-## Developer 
+📍 Córdoba, Argentina &nbsp;·&nbsp; 🗣️ Español · Inglés básico
 
+[![Email](https://img.shields.io/badge/Email-Contactar-D14836?style=for-the-badge)](mailto:sergiovaldivia@esigloxxiservicio.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-luissergiovaldivia-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/luissergiovaldivia)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Escribir-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/[COMPLETAR])
 
-### Puedes encontrarme en:
+🇦🇷 **Español** &nbsp;·&nbsp; 🇺🇸 [English](./README.en.md)
 
-* [luis_sergio_valdivia@hotmail.com](#email)
-* https://www.linkedin.com/in/luissergiovaldivia
+</div>
 
+---
 
+## 👋 Sobre mí
 
-### Descripcion personal
+Soy Sergio, programador de automatismos industriales y desarrollador Full Stack. Trabajé unos veinte años programando PLC en la industria automotriz de Argentina y Brasil, y participé en la puesta en marcha de la línea de armado general de la pick-up Frontier en Nissan (Aguascalientes, México).
 
+Me formé como desarrollador web en el bootcamp de soyHenry y me gusta crear sitios web que ayuden a resolver problemas reales.
 
+## 🛠️ Qué puedo hacer por ti
 
-<p align="left">
- Hola mi nombre es Sergio, soy un desarrollador  Full Stack Developer Web y de Automatismos Industriales. Realize un Diplomatura en Industria 4.0 en la UTN Facultad Reginal Resistencia. Estoy viviendo en Cordoba Argentina y me gusta desarrollar sitios web que puedan ayudarte a resolver tus problemas.
- Me he formado y especializado en el Bootcamp de soyHenry, además de trabajar durante veinte años como programado de automatismo en la Industria Automotriz de Argentina y Brasil.
- En el automatismo comence a programar plc de la marca Siemens Step 5, y lod PL7-3 de la marca Telemecanique. Seguido por la evolucion de la tecnologia continue con la programacion de Siemens Simatic S7-300 y S7-400 en el caso de Siemens y PL7-pro en Schneider. Hoy en dia realice una capacitacion en Tia Portal.
- En cuanto a developer Full Stack Developer manejo las tecnologias de Javascript,
- React.js, Node.js, express and sequelize.
- Realize el secundario tecnico el cual al terminar los seis años de cursado se me dio el titulo de Tecnico Electronico Indutrial. Me inscri en la UTN (Universidad Tecnologia Naciona Reginal Cordoba) y realize en cursado de Ingeniria Electronica la cualla cual curse hasta quinto año y teniendo aproba el cuarto año. 
- 
+- **Puesta en marcha de equipos de producción:** líneas y dispositivos, incluida la configuración de la red.
+- **Programación de PLC y HMI (IHM)** con Siemens TIA Portal y Step 7 (S7-300 / S7-400).
+- **Redes y seguridad industrial** con PROFINET y PROFIsafe.
+- **Migración de PLC:** de Siemens S5 a S7 o TIA Portal, y de Schneider TSX a PL7-Pro.
+- **Desarrollo web:** sitios y aplicaciones con React y Node.js.
 
-</p>
+## 🧰 Tecnologías
 
+**Automatización industrial**
 
-#
-###  Tecnologias 
+![Siemens](https://img.shields.io/badge/Siemens-009999?style=for-the-badge&logo=siemens&logoColor=white)
+![TIA Portal](https://img.shields.io/badge/TIA_Portal-009999?style=for-the-badge)
+![Simatic S7](https://img.shields.io/badge/Simatic_S7-009999?style=for-the-badge)
+![PROFINET](https://img.shields.io/badge/PROFINET-444444?style=for-the-badge)
+![PROFIsafe](https://img.shields.io/badge/PROFIsafe-444444?style=for-the-badge)
+![HMI](https://img.shields.io/badge/HMI-444444?style=for-the-badge)
+![Schneider PL7-Pro](https://img.shields.io/badge/Schneider_PL7--Pro-3DCD58?style=for-the-badge&logo=schneiderelectric&logoColor=white)
+![Allen-Bradley](https://img.shields.io/badge/Allen--Bradley-444444?style=for-the-badge)
+![PIC y ARM](https://img.shields.io/badge/PIC_y_ARM-444444?style=for-the-badge)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-#### Tecnologias Web
+**Desarrollo web**
 
-* Javascript
-* React.js
-* Node.js 
-* Express.js
-* SequeliZe.js      
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Less](https://img.shields.io/badge/Less-1D365D?style=for-the-badge&logo=less&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-#### Tecnologias Automatismo
+## 🏭 Experiencia en automatismo
 
-* Siemens Tia Portal
-* Siemens Simatic Step 7
-* Migracion de Siemens Step 5 a S7 o Tia Portal
-* Schneider PL7-Pro
-* Allen Bradley
-* Microcontrolador Pic y ARM
-* Lenguaje C/C++
+- **Nissan (Aguascalientes, México):** puesta en marcha de la línea de armado general de la pick-up Frontier, con PLC Siemens S7.
+- **Renault**
+  - Modificación del ciclo de funcionamiento del dispositivo de armado general del Clío.
+  - Modificación de los programas de PLC de un sistema de balancines y trineos con referencial común.
+  - Robot de encolado de vidrios: modificación del autómata TSX 67 para un nuevo ciclo de encolado. El proyecto fue monitoreado desde Renault Francia.
+  - Migración de la máquina de carga de fluidos en vehículos: de TSX 57 a PL7-Pro.
+  - Transfert X65 (Clío tres puertas): viaje a Brasil para respaldar los equipos Allen-Bradley y supervisar su desconexión y embalaje. En Argentina se reconfiguró la red y se puso en marcha el dispositivo.
+- **Peugeot-Citroën**
+  - Migración del PLC del conformador 207: de Siemens S5-115U a S7-400.
+  - Programa en Siemens S5 para nuevas mesas de inspección en el área de hornos, incluida su automatización.
+- **Lockheed Martin (hoy FAdeA, Fábrica Argentina de Aviones):** instalación de un autómata de supervisión en un horno autoclave.
 
-#### Tecnologias Industria 4.0
+## 💻 Proyectos web
 
-* TECNOLOGÍAS FACILITADORAS Y SISTEMAS
-CIBER-FÍSICOS
-* TRANSFORMACIÓN DIGITAL EN EMPRESAS
-* CLOUD COMPUTING, LA NUBE
-* BIG DATA, OPEN DATA Y DATA ANALYTICS
-* INTERNET DE LAS COSAS Y SMART CITIES
-* INTELIGENCIA ARTIFICIAL APLICADA
-* ROBÓTICA COLABORATIVA - COBOTS
-* CIBERSEGURIDAD INDUSTRIAL
-* FABRICACIÓN ADITIVA, IMPRESIÓN 3D Y 4D
-* BLOCKCHAIN Y LOS NUEVOS PILARES DE LA
-ECONOMÍA DIGITAL
+### PI-Pokémon (proyecto individual del bootcamp soyHenry)
 
+Aplicación en la que usé muchas tecnologías nuevas para mí.
 
+- **Front-end:** React y React-Redux, con el que hago las llamadas al back. CSS con Styled Components, con temas noche/día y versiones responsivas.
+- **Back-end:** PostgreSQL, Sequelize y Express. Armé una base de datos propia y la posibilidad de agregar nuevos pokémon. Los ordenamientos, búsquedas y filtros se hacen en el back.
+- Consumí la API gratuita de Pokémon y después creé mi propia base de datos.
+- Backup y seguimiento de versiones en GitHub.
+- Repositorio: [COMPLETAR: enlace]
 
+## 🌐 Industria 4.0
 
-#
-### Logos de tecnologias 
+Proyectos de la Diplomatura en Industria 4.0.
 
-#### Web
+### Logística de camiones (proyecto teórico)
 
-<p align="left">
-<img height="100" src="./img/javascript.jpg" /> </img> 
-<img height="100" src="./img/nodejs.png" /></img> 
-<img height="100" src="./img/expressjs.jpg" /></img>
-<img height="100" src="./img/sequelize.jpg" /></img>
-</p>
-<p align="right">
+Control del ingreso, la salida, la carga y el conductor de camiones de carga logística.
 
-</p>
+<img height="400" src="./img/logistica_camiones.jpg" alt="Diagrama del proyecto de logística de camiones" />
 
-#### Automatismo
+### Joyería 4.0
 
-<p align="left">
-<img height="50" src="./img/Siemens.png" />
-<img height="50" src="./img/Schneider_Electric_Logo.png" />
-<img height="50" src="./img/Allen_Bradley_Logo.png" />
-<img height="50" src="./img/arm.jpg" />
-<img height="50" src="./img/lenguajeC.jpg" />
-</p>
+El cliente elige un diseño y lo prueba en modo virtual, luego lo solicita y lo compra, y espera la joya en su casa. El proyecto contempla:
 
+- La importancia de las redes y la web para captar clientes.
+- El uso de la nube para la adquisición de datos.
+- Análisis de datos.
+- Gemelos digitales.
+- Robótica en la fabricación del producto.
+- Logística autónoma con vehículos y drones.
 
+<img height="400" src="./img/joyeria.jpg" alt="Diagrama del proyecto Joyería 4.0" />
 
-#
-###  Proyecto 
+## 🎓 Formación
 
-#### Proyecto Web
- 
-##### Proyecto Individual Pokemon
+- **Bootcamp Full Stack:** soyHenry.
+- **Diplomatura en Industria 4.0:** UTN, Facultad Regional Resistencia.
+- **Capacitación en TIA Portal.**
+- **Ingeniería Electrónica:** UTN, Facultad Regional Córdoba. Cursé hasta quinto año, con cuarto año aprobado.
+- **Técnico Electrónico Industrial:** secundario técnico de seis años.
 
-- Se Construyo una App utlizando React, Redux, Node y Sequelize.
-- Usar y practicar testing.
-- Se realizo Frontend y Backend 
-- Se aprendio a consumir datos de una API y crear una data base                 propia utilizando postgresql
+<details>
+<summary>Temas de la Diplomatura en Industria 4.0</summary>
 
-##### Proyecto Grupal Restorant
+- Tecnologías facilitadoras y sistemas ciberfísicos
+- Transformación digital en empresas
+- Cloud computing
+- Big data, open data y data analytics
+- Internet de las cosas y smart cities
+- Inteligencia artificial aplicada
+- Robótica colaborativa (cobots)
+- Ciberseguridad industrial
+- Fabricación aditiva, impresión 3D y 4D
+- Blockchain y los nuevos pilares de la economía digital
 
-#### Proyecto Automatismo
+</details>
 
--  Modificación del ciclo de funcionamiento del dispositivo de Armado General del Renault Clío 
--  Participación en Renault de la modificacion de los programas de PLC de un sistema Balanceles y trineos con referencial común.
-- Proyecto de Robot de encolado de vidrios, modificación del autómata TSX 67 para un nuevo ciclo de encolado del robot. El proyecto fue monitoreado desde Renault Francia.
-- Proyecto migración de PLC Conformador 207 Peugeot. El dispositivo tenia un PLC Siemenes S5-115U y se migro a un  S7-400
-- Proyecto de Tranfert X65(Renault Clio tres puertas). El proyecto consistia en viajar a Brasil, realizar backup de equipos Allen-Bradley y supervisar desconeccion, y envalajes de los dispositivos. Aqui en Argentina se re-conficura la red y se pone en marcha los dipositivo.
-- Se realiza programa (Siemens S5) para nuevas mesas de inspección en la área de hornos en la planta de Peuget - Citroen incluye la automatización de las mismas.
-- Migración de autómata de maquina encargada de carga de 
-  fluidos en vehiculo de la empresa Renault. Se realiza la migracion de un TSX 57 a un Pl7-pro
-- Colocación de autómata de supervisión en  Horno Autoclave perteneciente a la empresa Lockeed Matin (hoy Fadea -fabrica de aviones-)
+## 📫 Contacto
 
+Estoy abierto a proyectos freelance.
 
- #### Proyecto Industria 4.0 
-
- ##### Logistica de camiones
-- En este proyecto de caracter teorico se realiza el control del ingreso, salida, carga y conductor de camiones de carga logistica.    
-
-<p align="left">
-<img height="500" src="./img/logistica_camiones.jpg" />
-
-</p>
-
-##### Joyeria 4.0
-- En este nuevo proyecto el cliente realiza la compra de una joya a una joyeria 4.0
-El cliente cominza con elegir un diseño he implemerlo en modo virtual, luego la solicita y la compra y espera la misma en su  casa para su envio.
-
-  - Importancia de las redes y web que puedan captar clientes
-  - Uso de la nube o cloud para la adquisiscion de datos
-  - Implemtacion de analisis de datos
-  - Implematacion de gemelos digitales
-  - robotica en la fabicacion del producto
-  - logistica autonoma vehiculos y drones
-
-
-<p align="left">
-<img height="500" src="./img/joyeria.jpg" />
-</p>
- 
-   
-    
-  
-  
-   
-     
-    
-   
-   
-
-
+- Email: [sergiovaldivia@esigloxxiservicio.com](mailto:sergiovaldivia@esigloxxiservicio.com)
+- LinkedIn: [luissergiovaldivia](https://www.linkedin.com/in/luissergiovaldivia)
+- WhatsApp: https://wa.me/5493513110502?text=Hola%20Sergio%2C%20vi%20tu%20perfil%20de%20GitHub
