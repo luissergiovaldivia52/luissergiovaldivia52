@@ -142,4 +142,4 @@ Estoy abierto a proyectos freelance.
 
 - Email: [sergiovaldivia@esigloxxiservicio.com](mailto:sergiovaldivia@esigloxxiservicio.com)
 - LinkedIn: [luissergiovaldivia](https://www.linkedin.com/in/luissergiovaldivia)
-- WhatsApp: [COMPLETAR: número]
+- WhatsApp: [+54 9 351 3110502](https://wa.me/5493513110502?text=Hola%20Sergio%2C%20vi%20tu%20perfil%20de%20GitHub)
